@@ -28,6 +28,15 @@ Then open the local URL printed in the terminal.
 npm run build
 ```
 
+For Netlify, the checked-in `netlify.toml` uses the standard Next.js build:
+
+```bash
+npm run build:netlify
+```
+
+This produces the `.next` directory expected by Netlify's Next.js runtime,
+while the default build continues to produce the worker bundle used by Sites.
+
 ## Forms and integrations
 
 Consultation and college inquiry forms validate input and submit to the mock endpoint at `app/api/inquiries/route.ts`. Replace this endpoint with an email, CRM or database integration for production. Newsletter and WhatsApp links are also prepared for later integration.
