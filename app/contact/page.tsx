@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { CalendarCheck, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ContactForm } from "@/components/Forms";
+import { PageHero, SectionTitle } from "@/components/Shared";
+import { site } from "@/data/site";
+export const metadata={title:"Contact",description:"Book a consultation for IELTS, GRE, SOP, English communication and academic writing guidance."};
+export default function Contact(){return <main><PageHero eyebrow="Contact us" title="Let’s talk about where you want to go." text="Ask a question, request an assessment or book a consultation. We’ll help you identify the most useful next step." actions={false}/><section className="section contact-layout" id="consultation"><div><SectionTitle eyebrow="Start a conversation" title="Share your goal."/><ContactForm/></div><aside className="contact-aside"><h2>Contact details</h2><a href={`tel:${site.phone}`}><Phone/>{site.phone}</a><a href={`mailto:${site.email}`}><Mail/>{site.email}</a><a href="[WHATSAPP_URL]"><MessageCircle/>{site.whatsapp}</a><p><MapPin/>{site.location}</p><p><Clock/>{site.hours}</p><div className="quick-actions"><a className="button" href={`tel:${site.phone}`}>Call Now</a><a className="button ghost" href="[WHATSAPP_URL]">WhatsApp Us</a><Link className="button ghost" href={site.booking}>Book Consultation</Link></div><div className="map-placeholder"><MapPin/><span>Google Maps placeholder</span><small>[GOOGLE_MAPS_EMBED]</small></div></aside></section></main>}

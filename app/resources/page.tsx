@@ -1,0 +1,7 @@
+import Link from "next/link";
+import { ArrowUpRight, BookMarked } from "lucide-react";
+import { NewsletterForm } from "@/components/Forms";
+import { PageHero, SectionTitle } from "@/components/Shared";
+import { resources } from "@/data/resources";
+export const metadata={title:"Resources",description:"Practical IELTS, GRE, SOP, spoken English, interview and academic writing resources."};
+export default function Resources(){return <main><PageHero eyebrow="Resource library" title="Useful ideas for the work between sessions." text="Practical, focused guidance for tests, applications, communication and academic writing." actions={false}/><section className="section"><div className="resource-filters">{["All",...resources.map(r=>r[0])].map(x=><button key={x}>{x}</button>)}</div><div className="resource-grid">{resources.map(([cat,title],i)=><article key={title}><div className={`resource-cover rc-${i%4}`}><BookMarked/><span>[ARTICLE IMAGE]</span></div><span className="eyebrow">{cat}</span><h2>{title}</h2><p>[ARTICLE EXCERPT] A concise, practical introduction to the topic and what the reader will learn.</p><Link className="text-link" href={`/resources#article-${i}`}>Read placeholder article <ArrowUpRight/></Link></article>)}</div></section><section className="newsletter-panel"><div><SectionTitle eyebrow="The learning note" title="One useful idea, delivered monthly."/><p>No noise — only practical guidance for stronger English, applications and academic work.</p></div><NewsletterForm/></section></main>}

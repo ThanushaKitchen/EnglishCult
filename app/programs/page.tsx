@@ -1,0 +1,6 @@
+import Link from "next/link";
+import { ArrowRight, CalendarDays, Check, Clock3, MonitorPlay, Target } from "lucide-react";
+import { Cta, PageHero } from "@/components/Shared";
+import { programs } from "@/data/site";
+export const metadata={title:"Programs",description:"Flexible IELTS, GRE, SOP, spoken English, professional communication and academic writing programs."};
+export default function Programs(){return <main><PageHero eyebrow="Programs" title="A defined path. A plan you can follow." text="Each package brings together assessment, guided sessions, practice and feedback. Durations, schedules and fees remain editable to fit your offering."/><section className="section program-grid">{programs.map(([title,ideal,duration,format,outcomes,sessions,assessment])=><article className="program-card" key={title}><div className="program-top"><span className="eyebrow">[COURSE_FEE]</span><h2>{title}</h2><p>Ideal for {ideal}.</p></div><div className="program-meta"><span><Clock3/> {duration}</span><span><MonitorPlay/> {format}</span><span><CalendarDays/> {sessions}</span><span><Target/> {assessment}</span></div><h3>Key outcome</h3><p><Check/> {outcomes}</p><Link className="button ghost" href={`/contact?program=${encodeURIComponent(title)}`}>Ask about this program <ArrowRight/></Link></article>)}</section><Cta/></main>}

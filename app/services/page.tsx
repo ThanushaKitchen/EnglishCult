@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { AlertCircle } from "lucide-react";
+import { Cta, PageHero, ServiceCards } from "@/components/Shared";
+export const metadata={title:"Services",description:"IELTS, GRE, SOP, communication, soft-skills, interview, thesis and college group coaching."};
+export default function Services(){return <main><PageHero eyebrow="Our services" title="Focused expertise for every step forward." text="Choose the support that matches your immediate goal — or begin with an assessment to build a connected learning plan."/><section className="section"><ServiceCards/></section><section className="integrity-note"><AlertCircle/><div><h2>Ethical guidance is part of the service.</h2><p>SOP support uses accurate information supplied by the student. Academic and thesis guidance develops structure, language, understanding and presentation without misrepresenting authorship. Scores, admissions, visas and job outcomes are never guaranteed.</p><Link className="text-link" href="/legal#integrity">Read our Academic Integrity Policy</Link></div></section><Cta/></main>}
