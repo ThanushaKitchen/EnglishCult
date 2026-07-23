@@ -1,4 +1,4 @@
-# [INSTITUTE_NAME] Website
+# English Clut Website
 
 A responsive, multi-page website for an English communication and overseas education coaching institute.
 

@@ -1,6 +1,6 @@
 export const site = {
-  name: "[INSTITUTE_NAME]",
-  trainer: "[TRAINER_NAME]",
+  name: "English Clut",
+  trainer: "Ram Mohan Varanasi",
   phone: "[PHONE_NUMBER]",
   whatsapp: "[WHATSAPP_NUMBER]",
   email: "[EMAIL_ADDRESS]",
