@@ -1,5 +1,5 @@
 export const site = {
-  name: "English Clut",
+  name: "English Cult",
   trainer: "Ram Mohan Varanasi",
   phone: "[PHONE_NUMBER]",
   whatsapp: "[WHATSAPP_NUMBER]",

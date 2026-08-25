@@ -1,4 +1,4 @@
-# English Clut Website
+# English Cult Website
 
 A responsive, multi-page website for an English communication and overseas education coaching institute.
 
