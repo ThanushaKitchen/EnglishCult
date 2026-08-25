@@ -37,9 +37,15 @@ npm run build:netlify
 This produces the `.next` directory expected by Netlify's Next.js runtime,
 while the default build continues to produce the worker bundle used by Sites.
 
-## Forms and integrations
+## Forms and MySQL
 
-Consultation and college inquiry forms validate input and submit to the mock endpoint at `app/api/inquiries/route.ts`. Replace this endpoint with an email, CRM or database integration for production. Newsletter and WhatsApp links are also prepared for later integration.
+Consultation, college inquiry and newsletter forms validate input and store submissions in a PlanetScale-compatible MySQL database over its serverless HTTP driver. This works across Netlify and Cloudflare-based hosting without opening a direct database socket.
+
+1. Create a PlanetScale MySQL/Vitess database.
+2. Run `database/schema.sql` in its console.
+3. Set `MYSQL_HOST`, `MYSQL_USERNAME` and `MYSQL_PASSWORD` in the hosting environment.
+
+The forms intentionally show a temporary-unavailable message until all three credentials are configured. WhatsApp links remain prepared for later integration.
 
 ## Launch checklist
 
